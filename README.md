@@ -56,6 +56,8 @@
 
 <a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=440&height=28&lines=Ouroboros" alt="Ouroboros (Python Tutor)"></a>
 
+<a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=440&height=28&lines=To_Do_list" alt="To_Do_list"></a>
+
 <br>
 
 <h2>🧩 LeetCode</h2>
