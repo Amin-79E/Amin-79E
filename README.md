@@ -6,7 +6,7 @@
 
 </div>
 <br>
-<p>
+<p align="center">
   CSE student in Algeria, working toward AI engineering, exploring full-stack web and software development and cybersecurity.
 </p>
 <br>
