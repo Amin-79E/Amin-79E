@@ -113,6 +113,7 @@
 </p>
 
 ## 📫 Reach me
+[![SimpleX](https://img.shields.io/badge/SimpleX-0053D0?style=flat&logo=simplex&logoColor=white)](https://smp11.simplex.im/a#cvG-fFYu7kQj0ZEJe81KJl0PYn3VZn9xbvdhFnGTrDE)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/amin_79e)
 [![Proton Mail](https://img.shields.io/badge/Proton_Mail-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:AminM.BOUHADJAR@proton.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/mohammed-amin-bouhadjar-8b0178343/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/amin_79e)
