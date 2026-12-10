@@ -58,6 +58,10 @@
 - Goal: AI engineering, with a strong foundation in cybersecurity and software development.
 <br>
 
+<p align="center">
+  <img width="736" height="414" alt="griffith castle wallpaper pc(1)" src="https://github.com/user-attachments/assets/4a8f28cd-bdd8-468c-a433-b9d6b73db225" />
+</p>
+
 ## 🛠️ Projects
 <a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=400&height=28&lines=Restaurant+evaluator" alt="Restaurant evaluator"></a>
 
