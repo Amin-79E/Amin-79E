@@ -50,7 +50,6 @@
   <img src="https://img.shields.io/badge/ChromaDB-FF6A00?style=flat&logo=databricks&logoColor=white" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/QLoRA-8957e5?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyIDIgN2wxMCA1IDEwLTUtMTAtNXptMCAxMS41TDQuNSA5LjggMiAxMWwxMCA1IDEwLTUtMi41LTEuMkwxMiAxMy41em0wIDVMNC41IDE1LjMgMiAxNi41bDEwIDUgMTAtNS0yLjUtMS4yTDEyIDE4LjV6Ii8+PC9zdmc+" alt="QLoRA" />
 </p>
-<br>
 
 ## 🔭 What I'm working on
 
@@ -60,8 +59,10 @@
 
 <p align="center">
 <img width="500" height="281" alt="castle_500" src="https://github.com/user-attachments/assets/f908a873-3ae8-459c-99b0-2d3f6fad8ee1" />
-
 </p>
+
+<br>
+
 
 ## 🛠️ Projects
 <a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=400&height=28&lines=Restaurant+evaluator" alt="Restaurant evaluator"></a>
