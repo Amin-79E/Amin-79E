@@ -50,6 +50,12 @@
   <img src="https://img.shields.io/badge/ChromaDB-FF6A00?style=flat&logo=databricks&logoColor=white" alt="ChromaDB" />
   <img src="https://img.shields.io/badge/QLoRA-8957e5?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyIDIgN2wxMCA1IDEwLTUtMTAtNXptMCAxMS41TDQuNSA5LjggMiAxMWwxMCA1IDEwLTUtMi41LTEuMkwxMiAxMy41em0wIDVMNC41IDE1LjMgMiAxNi41bDEwIDUgMTAtNS0yLjUtMS4yTDEyIDE4LjV6Ii8+PC9zdmc+" alt="QLoRA" />
 </p>
+
+**Hardware:**
+
+<p>
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white" alt="Arduino" />
+</p>
 <br>
 
 ## 🔭 What I'm working on
