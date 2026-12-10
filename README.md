@@ -59,7 +59,8 @@
 <br>
 
 <p align="center">
-  <img width="736" height="414" alt="griffith castle wallpaper pc(1)" src="https://github.com/user-attachments/assets/4a8f28cd-bdd8-468c-a433-b9d6b73db225" />
+<img width="500" height="281" alt="castle_500" src="https://github.com/user-attachments/assets/f908a873-3ae8-459c-99b0-2d3f6fad8ee1" />
+
 </p>
 
 ## 🛠️ Projects
