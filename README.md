@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:8957e5&height=160&section=header&text=Hi,%20I'm%20Amin&font=Pacifico&fontSize=52&fontColor=ffffff&fontAlignY=45)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=A371F7&center=true&vCenter=true&width=520&lines=Building+RAG+systems;Fine-tuning+and+evaluating+LLMs;Software+development;Cybersecurity;Learning+something+every+day)](https://github.com/Amin-79E)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=A371F7&center=true&vCenter=true&width=600&height=50&repeat=true&lines=Building+RAG+systems;Fine-tuning+and+evaluating+LLMs;Software+development;Full+stack+web+development;Robotics+and+electronics;Cybersecurity;Learning+something+every+day;My+function+is+to+build+and+achieve)](https://github.com/Amin-79E)
 
 </div>
 <br>
