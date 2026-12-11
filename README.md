@@ -56,7 +56,13 @@
 <p>
   <img src="https://img.shields.io/badge/Arduino-00878F?style=flat&logo=arduino&logoColor=white" alt="Arduino" />
 </p>
-<br>
+
+**Security:**
+
+<p>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white" alt="Metasploit" />
+</p>
 
 ## 🔭 What I'm working on
 
