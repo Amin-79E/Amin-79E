@@ -62,6 +62,7 @@
 <p>
   <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" alt="Wireshark" />
   <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white" alt="Metasploit" />
+    <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPk5tYXA8L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDVDNi41IDUgMi41IDkgMSAxMmMxLjUgMyA1LjUgNyAxMSA3czkuNS00IDExLTdjLTEuNS0zLTUuNS03LTExLTd6bTAgMTEuNWE0LjUgNC41IDAgMTEwLTkgNC41IDQuNSAwIDAxMCA5em0wLTdhMi41IDIuNSAwIDEwMCA1IDIuNSAyLjUgMCAwMDAtNXoiLz48L3N2Zz4K" alt="Nmap" />
 </p>
 
 ## 🔭 What I'm working on
