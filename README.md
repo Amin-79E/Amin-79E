@@ -5,11 +5,10 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=A371F7&center=true&vCenter=true&width=600&height=50&repeat=true&lines=Building+RAG+systems;Fine-tuning+and+evaluating+LLMs;Software+development;Full+stack+web+development;Robotics+and+electronics;Cybersecurity;Learning+something+every+day;My+function+is+to+build+and+achieve)](https://github.com/Amin-79E)
 
 </div>
-<br>
 <p align="center">
-  CSE student in Algeria, working toward AI engineering, exploring full-stack web and software development and cybersecurity.
+  CSE student at Université 8 Mai 1945 – Guelma, Algeria, working toward AI engineering.<br>
+  I learn by building: LLM projects first, backed by web development and cybersecurity skills.
 </p>
-<br>
 
 ## ⚙️ Stack
 
@@ -65,6 +64,8 @@
     <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPk5tYXA8L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDVDNi41IDUgMi41IDkgMSAxMmMxLjUgMyA1LjUgNyAxMSA3czkuNS00IDExLTdjLTEuNS0zLTUuNS03LTExLTd6bTAgMTEuNWE0LjUgNC41IDAgMTEwLTkgNC41IDQuNSAwIDAxMCA5em0wLTdhMi41IDIuNSAwIDEwMCA1IDIuNSAyLjUgMCAwMDAtNXoiLz48L3N2Zz4K" alt="Nmap" />
 </p>
 
+<br>
+
 ## 🔭 What I'm working on
 
 - Learning cybersecurity (TryHackMe), full stack web development and AI/ML fundamentals.
@@ -114,15 +115,12 @@
 <br>
 <h3 align="center">📊 GitHub Statistics</h3>
 
-<p align="center">
-  <img width="500" src="https://github-stats-extended.vercel.app/api?username=Amin-79E&show_icons=true&bg_color=0d1117&title_color=A371F7&icon_color=EA80FC&text_color=c9d1d9&hide_border=true" alt="GitHub Statistics" />
-</p>
-
+![3D contributions](./profile-3d-contrib/profile-purple.svg)
 
 <p align="center">
   <img
     width="500"
-    src="https://streak-stats.demolab.com/?user=Amin-79E&hide_border=true&background=0d1117&ring=A371F7&fire=EA80FC&currStreakLabel=A371F7&sideLabels=A371F7&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e"
+    src="https://streak-stats.demolab.com/?user=Amin-79E&hide_border=true&hide_longest_streak=true&background=0d1117&ring=A371F7&fire=EA80FC&currStreakLabel=A371F7&sideLabels=A371F7&currStreakNum=c9d1d9&sideNums=c9d1d9&dates=8b949e"
     alt="GitHub Streak"
   />
 </p>
