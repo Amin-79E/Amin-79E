@@ -86,9 +86,12 @@
 
 <br>
 
-<h2>🧩 LeetCode</h2>
+<h2>🧩 Kaggle & LeetCode</h2>
 
 <p align="center">
+  <a href="https://www.kaggle.com/amin79e">
+    <img src="https://img.shields.io/badge/Kaggle-amin79e-8957e5?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=1a1033" alt="Kaggle" /></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://leetcode.com/u/Amin-bouhadjar/">
     <img src="https://img.shields.io/badge/LeetCode-Amin--bouhadjar-8957e5?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1033" alt="LeetCode" /></a>
 </p>
