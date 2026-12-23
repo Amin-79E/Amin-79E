@@ -104,7 +104,7 @@
   <a href="https://tryhackme.com/p/Amin79Ee">
     <img src="https://img.shields.io/badge/TryHackMe-Amin79Ee-8957e5?style=for-the-badge&logo=tryhackme&logoColor=white&labelColor=1a1033" alt="TryHackMe" /></a>
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://profile.hackthebox.com/">
+  <a href="https://profile.hackthebox.com/profile/01a1f683-60b1-7036-aba0-9e7fafba2440?utm_medium=copy_url">
     <img src="https://img.shields.io/badge/HackTheBox-Amin79Ee-8957e5?style=for-the-badge&logo=hackthebox&logoColor=white&labelColor=1a1033" alt="Hack The Box" /></a>
 </p>
 <br>
