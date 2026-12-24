@@ -6,7 +6,7 @@
 
 </div>
 <p align="center">
-  CSE student at Université 8 Mai 1945 – Guelma, Algeria, working toward AI engineering.<br>
+  CS engineering student at Université 8 Mai 1945 – Guelma, Algeria, working toward AI engineering.<br>
   I learn by building: LLM projects first, backed by web development and cybersecurity skills.
 </p>
 
