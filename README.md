@@ -65,6 +65,7 @@
   <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white" alt="Metasploit" />
   <img src="https://img.shields.io/badge/Nmap-4682B4?style=flat&logo=data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPk5tYXA8L3RpdGxlPjxwYXRoIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTEyIDVDNi41IDUgMi41IDkgMSAxMmMxLjUgMyA1LjUgNyAxMSA3czkuNS00IDExLTdjLTEuNS0zLTUuNS03LTExLTd6bTAgMTEuNWE0LjUgNC41IDAgMTEwLTkgNC41IDQuNSAwIDAxMCA5em0wLTdhMi41IDIuNSAwIDEwMCA1IDIuNSAyLjUgMCAwMDAtNXoiLz48L3N2Zz4K" alt="Nmap" />
   <img src="https://img.shields.io/badge/tcpdump-2F5D8A?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0iTTQgNmw2IDYtNiA2TTEzIDE4aDciLz48L3N2Zz4=" alt="tcpdump" />
+    <img src="https://img.shields.io/badge/Gobuster-00ADD8?style=flat&logo=go&logoColor=white" alt="Gobuster" />
 </p>
 
 <br>
