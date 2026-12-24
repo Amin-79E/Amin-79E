@@ -117,8 +117,6 @@
 
 <br>
 
-
-<br>
 <h3 align="center">📊 GitHub Statistics</h3>
 
 ![3D contributions](./profile-3d-contrib/profile-purple.svg)
