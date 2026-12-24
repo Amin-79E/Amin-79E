@@ -2,7 +2,7 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:8957e5&height=160&section=header&text=Hi,%20I'm%20Amin&font=Pacifico&fontSize=52&fontColor=ffffff&fontAlignY=45)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=A371F7&center=true&vCenter=true&width=600&height=50&repeat=true&lines=Building+RAG+systems;Fine-tuning+and+evaluating+LLMs;Software+development;Full+stack+web+development;Robotics+and+electronics;Cybersecurity;Learning+something+every+day;My+function+is+to+build+and+achieve)](https://github.com/Amin-79E)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1200&color=A371F7&center=true&vCenter=true&width=600&height=50&repeat=true&lines=Building+RAG+systems;Fine-tuning+and+evaluating+LLMs;Software+development;Full+stack+web+development;Robotics+and+electronics;Cybersecurity;Learning+something+every+day)](https://github.com/Amin-79E)
 
 </div>
 <p align="center">
@@ -136,3 +136,5 @@
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/amin_79e)
 [![Proton Mail](https://img.shields.io/badge/Proton_Mail-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:AminM.BOUHADJAR@proton.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjUiIHI9IjIuNSIvPjxwYXRoIGQ9Ik0zIDloNHYxMkgzek0xMCA5aDR2MS44Yy44LTEuMyAyLjMwMC0yLjEgNC0yLjEgMyAwIDQgMS45MDAgNCA1VjIxaC00di02LjUwMGMwLTEuNjAwLS40LTIuNjAwLTEuODAwLTIuNjAwLTEuNzAwIDAtMi4yMDAgMS4yMDAtMi4yMDAgMi45MDBWMjFoLTR6Ii8+PC9zdmc+)](https://www.linkedin.com/in/mohammed-amin-bouhadjar-8b0178343/)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:8957e5&height=120&section=footer&text=My%20function%20is%20to%20build%20and%20achieve&font=Pacifico&fontSize=24&fontColor=ffffff&fontAlignY=70)
