@@ -136,4 +136,4 @@
 [![SimpleX](https://img.shields.io/badge/SimpleX-0053D0?style=flat&logo=simplex&logoColor=white)](https://smp11.simplex.im/a#cvG-fFYu7kQj0ZEJe81KJl0PYn3VZn9xbvdhFnGTrDE)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat&logo=telegram&logoColor=white)](https://t.me/amin_79e)
 [![Proton Mail](https://img.shields.io/badge/Proton_Mail-6D4AFF?style=flat&logo=protonmail&logoColor=white)](mailto:AminM.BOUHADJAR@proton.me)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/mohammed-amin-bouhadjar-8b0178343/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjUiIHI9IjIuNSIvPjxwYXRoIGQ9Ik0zIDloNHYxMkgzek0xMCA5aDR2MS44Yy44LTEuMyAyLjMwMC0yLjEgNC0yLjEgMyAwIDQgMS45MDAgNCA1VjIxaC00di02LjUwMGMwLTEuNjAwLS40LTIuNjAwLTEuODAwLTIuNjAwLTEuNzAwIDAtMi4yMDAgMS4yMDAtMi4yMDAgMi45MDBWMjFoLTR6Ii8+PC9zdmc+)](https://www.linkedin.com/in/mohammed-amin-bouhadjar-8b0178343/)
