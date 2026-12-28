@@ -90,11 +90,11 @@
 
 
 ## 🛠️ Projects
-<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=400&height=28&lines=Restaurant+evaluator" alt="Restaurant evaluator"></a>
+<a href="https://github.com/Amin-79E/Argus"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Argus"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=440&height=28&lines=Argus" alt="Argus"></a>
 
 <a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Python-Tutor"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=440&height=28&lines=Ouroboros" alt="Ouroboros (Python Tutor)"></a>
 
-<a href="https://github.com/Amin-79E/To-Do-list"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/To-Do-List"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=440&height=28&lines=To+Do+list" alt="To Do list"></a>
+<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://img.shields.io/badge/View_repo-8957e5?style=flat&logo=github&logoColor=white" alt="Repo"></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/Amin-79E/Learning-RAG"><img align="middle" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&weight=700&color=EA80FC&repeat=false&width=400&height=28&lines=Restaurant+evaluator" alt="Restaurant evaluator"></a>
 
 <br>
 
