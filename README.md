@@ -98,7 +98,7 @@
 
 <br>
 
-<h2>🧩 Kaggle & Huggingface</h2>
+<h2>🧩 Kaggle & Hugging Face</h2>
 
 <p align="center">
   <a href="https://www.kaggle.com/amin79e">
